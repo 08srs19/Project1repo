@@ -1,0 +1,9 @@
+utilities\ExcelUtilities.class
+utilities\FileUploadUtilities.class
+utilities\ScreenshotUtilities.class
+pages\LoginPage.class
+demo\Project1\App.class
+utilities\ExtentReportUtility.class
+utilities\PageUtilities.class
+constant\Constant.class
+pages\ManageNewsPage.class

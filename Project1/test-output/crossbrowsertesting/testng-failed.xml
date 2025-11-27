@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [crossbrowsertesting]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Chrome Test(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="testscript.ManageNewsTest">
+        <methods>
+          <include name="verifyUserCanAddNews"/>
+          <include name="browserQuitAndClose"/>
+          <include name="browserInitialization"/>
+        </methods>
+      </class> <!-- testscript.ManageNewsTest -->
+    </classes>
+  </test> <!-- Chrome Test(failed) -->
+</suite> <!-- Failed suite [crossbrowsertesting] -->

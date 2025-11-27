@@ -1,0 +1,6 @@
+testscript\Base.class
+testscript\ManageNewsTest.class
+testscript\LoginTest.class
+testscript\Login.class
+generateReport\Listeners.class
+retry\Retry.class
